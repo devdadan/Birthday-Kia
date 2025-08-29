@@ -25,13 +25,19 @@ svg>path {
 }
 
 html[data-bs-theme="dark"] .navbar {
-    background-color: rgba(var(--bs-dark-rgb), 0.75) !important;
+    /* background-color: rgba(var(--bs-dark-rgb), 0.75) !important; */
+    /* background-color: rgba(255, 192, 203, 0.75) !important; */
+    background: linear-gradient(90deg, #ff80ab, #9c27b0);
+
     backdrop-filter: blur(0.5rem);
 }
 
 html[data-bs-theme="light"] .navbar {
-    background-color: rgba(var(--bs-light-rgb), 0.75) !important;
+    /* background-color: rgba(var(--bs-light-rgb), 0.75) !important; */
+    /* background-color: rgba(255, 192, 203, 0.75) !important; */
+     background: linear-gradient(90deg, #ff80ab, #9c27b0);
     backdrop-filter: blur(0.5rem);
+    
 }
 
 html[data-bs-theme="dark"] .text-theme-auto {
@@ -40,6 +46,7 @@ html[data-bs-theme="dark"] .text-theme-auto {
 
 html[data-bs-theme="light"] .text-theme-auto {
     color: rgb(var(--bs-dark-rgb));
+    
 }
 
 html[data-bs-theme="dark"] .nav-link {
@@ -47,15 +54,20 @@ html[data-bs-theme="dark"] .nav-link {
 }
 
 html[data-bs-theme="light"] .nav-link {
-    color: rgba(var(--bs-black-rgb), 0.5);
+    /* color: rgba(var(--bs-black-rgb), 0.5); */
+    color: aliceblue;
+    font-family: 
+    'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
+
 
 html[data-bs-theme="dark"] .bg-theme-auto {
     background-color: var(--bs-gray-800);
 }
 
 html[data-bs-theme="light"] .bg-theme-auto {
-    background-color: var(--bs-gray-100);
+    /* background-color: var(--bs-gray-100); */
+    background-color: rgba(255, 192, 203, 0.75) !important;
 }
 
 html[data-bs-theme="dark"] .btn-outline-auto {
@@ -113,4 +125,35 @@ html[data-bs-theme="light"] .bg-overlay-auto {
 
 .gif-image {
     max-height: 10rem;
+}
+.menus{
+    color: aliceblue;
+}
+
+.ballon {
+  position: absolute;
+  width: 80px;
+  height: auto;
+  bottom: -150px; /* mulai dari luar layar */
+  animation: flyUp 3s ease-out forwards;
+  z-index: 10;
+}
+
+.ballon-left {
+  left: 15%;
+}
+
+.ballon-right {
+  right: 15%;
+}
+
+@keyframes flyUp {
+  from {
+    transform: translateY(200px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
 }

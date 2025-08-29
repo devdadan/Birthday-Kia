@@ -12,12 +12,69 @@ html {
 }
 
 .font-esthetic {
-    font-family: 'Sacramento', cursive !important;
+    font-family: 'Comic Neue', cursive !important;
 }
+.font-custom {
+    font-family: 'Fredoka One';
+    color: #4A148C;
+    font-size: large;
+}
+.font-custom2 {
+    font-family: 'Comic Neue';
+    color: #6A1B9A;
+}
+.font-custom3 {
+    font-family: 'Arial Black';
+    color: #302ecc;
+}
+
+
 
 .font-arabic {
     font-family: 'Noto Naskh Arabic', serif !important;
 }
+
+   .biruungu {
+      padding: 12px 24px;
+      font-size: 18px;
+      font-weight: bold;
+      color: white;
+      border: none;
+      border-radius: 25px;
+      cursor: pointer;
+      background: linear-gradient(45deg, #2196F3, #9C27B0); /* biru ke ungu */
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      transition: transform 0.3s, box-shadow 0.3s;
+      position: absolute;
+      bottom: 10px;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+    .biruungu3{
+         /* position: absolute; */
+        bottom: 20px;         /* jarak dari bawah */
+        left: 50%;            /* posisikan ke tengah horizontal */
+        transform: translateX(-50%);  /* biar benar-benar center */
+
+        padding: 12px 24px;
+        font-size: 18px;
+        font-weight: bold;
+        color: white;
+        border: none;
+        border-radius: 25px;
+        cursor: pointer;
+        background: linear-gradient(45deg, #2196F3, #9C27B0);
+        box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        transition: transform 0.3s, box-shadow 0.3s;
+       
+    }
+    /* .kntr{
+        position: relative;
+    } */
+    .biruungu:hover {
+      transform: scale(1.1);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+    }
 
 .img-center-crop {
     width: 13rem;
@@ -64,7 +121,11 @@ html[data-bs-theme="dark"] .bg-light-dark {
 }
 
 html[data-bs-theme="light"] .bg-white-black {
-    background-color: rgb(var(--bs-white-rgb));
+    /* background-color: rgb(var(--bs-white-rgb)); */
+   /* background-color: rgba(255, 192, 203, 0.75) !important; */
+   background-color: #ffc1cc; /* fallback */
+background: linear-gradient(to bottom, #ffffff, #ffe4ec, #ffc1cc);
+
 }
 
 html[data-bs-theme="dark"] .bg-white-black {
@@ -113,3 +174,88 @@ svg {
 .no-gap-bottom {
     margin-bottom: -0.75rem !important;
 }
+
+.balloon {
+      position: absolute;
+      bottom: -150px;
+      width: 60px;
+      height: 80px;
+      background: red;
+      border-radius: 50% 50% 50% 50%;
+      opacity: 0.8;
+      animation: floatUp 10s linear infinite;
+    }
+
+    .balloon::after {
+      content: "";
+      position: absolute;
+      bottom: -20px;
+      left: 50%;
+      width: 2px;
+      height: 20px;
+      background: #555;
+    }
+
+    @keyframes floatUp {
+      0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+      }
+      10% { opacity: 1; }
+      100% {
+        transform: translateY(-120vh) rotate(20deg);
+        opacity: 0;
+      }
+    }
+
+    /* Variasi posisi dan warna */
+    .b1 { left: 20%; background: #FF4081; animation-duration: 12s; }
+    .b2 { left: 40%; background: #2196F3; animation-duration: 15s; }
+    .b3 { left: 60%; background: #9C27B0; animation-duration: 10s; }
+    .b4 { left: 80%; background: #FFEB3B; animation-duration: 18s; }
+
+
+    #typing {
+  font-size: 28px;
+  font-weight: bold;
+  color: #4A148C;
+  animation: glow 2s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+  from { text-shadow: 0 0 5px #fff, 0 0 10px #9C27B0; }
+  to   { text-shadow: 0 0 15px #fff, 0 0 25px #9C27B0; }
+}
+
+ .lottie-box {
+      width: 250px;
+      height: 250px;
+      opacity: 0;
+      transform: translateY(100px);
+      transition: all 1s ease-out;
+    }
+
+    /* saat aktif (muncul) */
+    .lottie-box.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    #welcome{
+        background-image: url('../assets/images/Copy of My Little Pony.png');
+        background-size: cover;
+    }
+
+    #home{
+        background-image: url('../assets/images/download.png');
+        background-size: cover;
+    }
+
+    #wedding-date{
+        background-image: url('../assets/images/bg3.jpg');
+        background-size: cover;
+        
+    }
+    .almt{
+       text-shadow: 2px 2px 4px rgba(0,0,0,0.25);
+    }

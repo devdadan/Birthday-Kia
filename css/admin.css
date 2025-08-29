@@ -39,6 +39,7 @@ html[data-bs-theme="dark"] .btn-theme-auto:hover:not(.nav-link.active) {
 
 html[data-bs-theme="light"] .btn-theme-auto:hover:not(.nav-link.active) {
     color: var(--bs-dark);
+    /* color: #302ecc; */
     background-color: var(--bs-gray-300);
 }
 
